@@ -1,0 +1,2052 @@
+Id;IdViviendaHogar;UPM;NVivienda;NHogar;IdDepartamentoDistrito;Orden;IdTipoVehiculo;TipoVehiculo;TipoVehiculoOtro;IdCategoriaVehiculo;CategoriaVehiculo;IdPropiedadVehiculo;PropiedadVehiculoOtro;IdTipoCombustible;TipoCombustible;TipoCombustibleOtro;CilindradaMotor;AnioVehiculo;Fex;IdZonaEstratoSEDistancia
+1;3;8;13;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2017;206;221
+2;4;8;15;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;509;221
+3;5;8;21;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2016;147;221
+4;7;8;36;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1995;107;221
+5;8;8;37;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;1999;131;221
+6;10;57;1;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2018;309;221
+7;11;57;15;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1300;2010;223;221
+8;12;57;20;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1999;2004;548;221
+9;13;57;21;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1999;378;221
+10;13;57;21;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2004;378;221
+11;13;57;21;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;378;221
+12;14;57;36;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;373;221
+13;14;57;36;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;373;221
+14;17;118;1;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1985;73;231
+15;18;118;2;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;97;231
+16;19;118;6;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2008;248;231
+17;20;118;9;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2018;415;231
+18;21;118;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;294;231
+19;22;118;18;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2018;118;231
+20;22;118;18;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;118;231
+21;23;118;20;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;242;231
+22;23;118;20;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1998;242;231
+23;23;118;20;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;242;231
+24;24;118;27;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;249;231
+25;25;167;4;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;193;221
+26;26;167;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;148;221
+27;27;167;14;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2008;181;221
+28;28;167;16;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2011;209;221
+29;28;167;16;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2002;209;221
+30;28;167;16;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2015;209;221
+31;29;167;29;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2014;190;221
+32;31;167;36;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;189;221
+33;32;167;39;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;153;221
+34;33;210;2;1;0;1;3;Camion; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1979;146;221
+35;36;210;24;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;9999;239;221
+36;37;210;33;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;189;221
+37;38;210;41;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;128;221
+38;39;210;46;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;98;221
+39;39;210;46;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;98;221
+40;40;210;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;331;221
+41;41;210;55;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;2001;146;221
+42;41;210;55;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;146;221
+43;41;210;55;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2009;146;221
+44;41;210;55;1;0;4;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1999;146;221
+45;42;230;20;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2004;505;231
+46;43;230;32;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;606;231
+47;43;230;32;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2019;606;231
+48;44;230;39;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;247;231
+49;44;230;39;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2018;247;231
+50;44;230;39;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2019;247;231
+51;45;230;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;672;231
+52;46;230;52;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2010;294;231
+53;46;230;52;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;2002;294;231
+54;47;296;9;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2009;788;211
+55;48;296;16;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;475;211
+56;49;296;18;1;0;1;6;MotoCarro;MOTO CARRO;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2017;239;211
+57;52;296;52;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;417;211
+58;53;296;58;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;214;211
+59;54;296;71;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;338;211
+60;55;323;11;1;0;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2021;229;212
+61;59;323;43;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;214;212
+62;63;323;79;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;91;212
+63;64;346;8;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2000;619;221
+64;65;346;16;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2008;438;221
+65;65;346;16;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;438;221
+66;65;346;16;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;1998;438;221
+67;69;346;57;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;1;Diesel; ;200;2014;546;221
+68;70;375;18;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;425;212
+69;70;375;18;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;425;212
+70;70;375;18;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;425;212
+71;72;375;31;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2004;373;212
+72;76;375;74;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;169;212
+73;77;375;80;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;211;212
+74;77;375;80;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2006;211;212
+75;77;375;80;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2006;211;212
+76;78;409;9;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1994;188;221
+77;80;409;22;2;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;634;221
+78;81;409;29;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;415;221
+79;81;409;29;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;415;221
+80;82;409;40;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2000;368;221
+81;82;409;40;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;368;221
+82;84;409;48;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1999;413;221
+83;84;409;48;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1999;413;221
+84;85;409;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2015;588;221
+85;85;409;49;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;588;221
+86;86;409;68;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2017;285;221
+87;88;422;15;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1999;236;231
+88;89;422;22;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;216;231
+89;94;422;53;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;252;231
+90;94;422;53;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;252;231
+91;95;422;57;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;253;231
+92;96;450;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;223;211
+93;97;450;17;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1800;2002;220;211
+94;97;450;17;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1997;220;211
+95;99;450;27;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;370;211
+96;99;450;27;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2400;1984;370;211
+97;99;450;27;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;370;211
+98;99;450;27;1;0;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;370;211
+99;101;450;48;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;397;211
+100;103;450;62;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2004;307;211
+101;105;457;4;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1993;202;221
+102;107;457;19;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2009;335;221
+103;107;457;19;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;335;221
+104;108;457;22;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;9999;267;221
+105;109;457;23;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;255;221
+106;110;457;25;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;125;221
+107;110;457;25;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1966;125;221
+108;111;457;31;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2014;281;221
+109;112;457;40;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;234;221
+110;113;509;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2022;313;221
+111;114;509;37;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;613;221
+112;117;569;3;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2002;406;231
+113;117;569;3;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2012;406;231
+114;117;569;3;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;406;231
+115;118;569;20;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2014;349;231
+116;118;569;20;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;349;231
+117;119;569;23;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2020;268;231
+118;120;569;45;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;857;231
+119;120;569;45;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2008;857;231
+120;121;569;61;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;482;231
+121;122;574;2;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;515;221
+122;123;574;11;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1996;439;221
+123;124;574;14;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;277;221
+124;125;574;15;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2009;252;221
+125;126;574;28;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2002;259;221
+126;126;574;28;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2016;259;221
+127;127;574;30;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;2005;232;221
+128;127;574;30;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2005;232;221
+129;127;574;30;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2021;232;221
+130;128;574;36;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;367;221
+131;128;574;36;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1998;367;221
+132;128;574;36;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;367;221
+133;129;574;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;468;221
+134;129;574;49;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2013;468;221
+135;130;574;52;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1300;2009;212;221
+136;130;574;52;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2008;212;221
+137;132;607;11;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;116;232
+138;132;607;11;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2021;116;232
+139;133;607;37;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2006;49;232
+140;133;607;37;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2014;49;232
+141;134;607;40;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;175;232
+142;135;607;47;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;37;232
+143;136;607;54;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2013;64;232
+144;136;607;54;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;900;2009;64;232
+145;137;649;2;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2012;1993;255;221
+146;138;649;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1998;237;221
+147;138;649;10;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;237;221
+148;139;649;16;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2006;195;221
+149;139;649;16;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;195;221
+150;141;649;26;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2021;145;221
+151;143;649;33;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;226;221
+152;143;649;33;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;226;221
+153;144;649;38;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2010;250;221
+154;144;649;38;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;250;221
+155;145;687;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2017;38;232
+156;145;687;9;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;38;232
+157;146;687;17;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;151;232
+158;146;687;17;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;151;232
+159;147;687;24;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;144;232
+160;147;687;24;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;144;232
+161;147;687;24;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;144;232
+162;150;701;28;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2016;199;231
+163;150;701;28;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2016;199;231
+164;152;701;41;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2000;153;231
+165;153;701;45;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2019;246;231
+166;154;701;49;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1998;158;231
+167;156;727;29;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2019;1294;221
+168;159;769;2;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2009;280;221
+169;161;769;17;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;231;221
+170;164;769;39;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2020;222;221
+171;165;812;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;982;221
+172;167;829;17;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2006;457;231
+173;168;829;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2004;681;231
+174;168;829;46;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2400;2013;681;231
+175;168;829;46;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2012;681;231
+176;170;829;69;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2011;815;231
+177;170;829;69;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;815;231
+178;171;859;12;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;203;222
+179;173;859;29;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;139;222
+180;177;859;41;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2007;221;222
+181;180;897;25;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3500;2011;603;231
+182;182;899;34;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2004;240;211
+183;183;899;36;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;314;211
+184;184;899;38;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;215;211
+185;184;899;38;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;1;Diesel; ;175;2019;215;211
+186;185;899;44;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2018;116;211
+187;186;899;47;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;390;211
+188;187;899;61;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2001;495;211
+189;188;899;67;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;332;211
+190;189;899;73;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;136;211
+191;190;899;75;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;1993;215;211
+192;192;905;5;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;137;212
+193;194;905;16;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;5000;2014;80;212
+194;195;905;27;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;276;212
+195;198;905;34;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2006;61;212
+196;200;905;51;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;190;212
+197;200;905;51;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;190;212
+198;202;917;6;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;354;221
+199;203;917;16;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2014;320;221
+200;204;917;21;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2006;307;221
+201;206;917;49;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;205;221
+202;207;973;3;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;6000;1991;206;132
+203;207;973;3;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;1990;206;132
+204;207;973;3;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;6000;1985;206;132
+205;207;973;3;1;0;4;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;1995;206;132
+206;208;973;41;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2011;409;132
+207;208;973;41;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2014;409;132
+208;208;973;41;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2018;409;132
+209;209;973;64;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;505;132
+210;209;973;64;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2018;505;132
+211;210;973;65;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2015;391;132
+212;213;1001;32;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1996;180;221
+213;214;1001;38;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2008;903;221
+214;215;1001;66;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2013;377;221
+215;215;1001;66;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2016;377;221
+216;216;1001;68;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;4000;2015;335;221
+217;219;1029;12;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3200;2004;342;131
+218;219;1029;12;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2001;342;131
+219;219;1029;12;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3200;1997;342;131
+220;220;1029;30;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2013;203;131
+221;221;1029;45;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2014;230;131
+222;221;1029;45;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2008;230;131
+223;222;1067;7;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;385;121
+224;222;1067;7;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1982;385;121
+225;223;1067;15;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2016;623;121
+226;223;1067;15;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2015;623;121
+227;224;1067;31;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;315;121
+228;226;1067;63;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;379;121
+229;227;1073;5;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2006;194;122
+230;228;1073;7;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2013;125;122
+231;228;1073;7;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2005;125;122
+232;229;1073;13;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;128;122
+233;230;1073;27;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1993;288;122
+234;231;1073;28;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2020;116;122
+235;231;1073;28;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2020;116;122
+236;231;1073;28;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2019;116;122
+237;232;1073;48;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2009;128;122
+238;232;1073;48;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2018;128;122
+239;232;1073;48;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2015;128;122
+240;233;1100;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;183;131
+241;234;1100;38;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;4;Flex;FLEX;1800;2019;260;131
+242;236;1100;57;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;247;131
+243;237;1100;59;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;161;131
+244;238;1127;16;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;344;121
+245;239;1127;22;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;432;121
+246;240;1127;24;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1985;325;121
+247;241;1127;50;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2006;301;121
+248;243;1127;83;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;4;ES DE LA MADRE PERO ESTA EN SUCESION, ELLA UTILIZA A MENUDO;2;Nafta; ;1500;2000;362;121
+249;244;1153;23;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2002;135;111
+250;244;1153;23;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;135;111
+251;247;1153;70;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;96;111
+252;248;1153;73;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1800;1998;103;111
+253;250;1170;8;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;273;121
+254;251;1170;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;607;121
+255;251;1170;10;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2000;607;121
+256;252;1170;18;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1500;2010;246;121
+257;252;1170;18;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2010;246;121
+258;253;1170;20;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;234;121
+259;256;1222;3;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;5;Alcohol;ALCOHOL;1500;2017;627;121
+260;256;1222;3;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2016;627;121
+261;258;1222;14;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2004;365;121
+262;259;1222;47;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2006;873;121
+263;260;1222;50;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2015;97;121
+264;262;1224;17;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2018;479;131
+265;263;1224;18;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2400;1995;464;131
+266;263;1224;18;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2008;464;131
+267;264;1224;45;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;389;131
+268;264;1224;45;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;389;131
+269;265;1224;47;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;261;131
+270;265;1224;47;1;0;2;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;99999;1998;261;131
+271;267;1271;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;433;121
+272;267;1271;10;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;433;121
+273;268;1271;12;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;303;121
+274;268;1271;12;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;303;121
+275;269;1271;15;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;602;121
+276;269;1271;15;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;602;121
+277;269;1271;15;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;602;121
+278;270;1271;18;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2014;192;121
+279;270;1271;18;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;150;9999;192;121
+280;271;1271;32;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1996;328;121
+281;272;1271;48;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2012;290;121
+282;272;1271;48;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2011;290;121
+283;275;1306;6;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1100;2005;529;131
+284;275;1306;6;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;529;131
+285;276;1306;37;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2017;440;131
+286;276;1306;37;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;2005;440;131
+287;277;1306;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;595;131
+288;278;1306;61;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2006;496;131
+289;278;1306;61;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1994;496;131
+290;278;1306;61;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2800;2007;496;131
+291;279;1327;32;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;35;132
+292;280;1327;35;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2020;110;132
+293;281;1327;42;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;283;132
+294;281;1327;42;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;283;132
+295;282;1327;45;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1997;108;132
+296;282;1327;45;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2000;108;132
+297;283;1327;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;221;132
+298;283;1327;46;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2010;221;132
+299;284;1327;55;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2018;264;132
+300;284;1327;55;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2018;264;132
+301;285;1327;56;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2015;180;132
+302;285;1327;56;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1900;2001;180;132
+303;285;1327;56;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2021;180;132
+304;287;1348;24;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;85;122
+305;288;1348;36;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2600;2007;614;122
+306;288;1348;36;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;2004;614;122
+307;289;1348;37;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2015;130;122
+308;290;1348;41;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;315;122
+309;291;1379;13;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;170;132
+310;292;1379;31;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;151;132
+311;292;1379;31;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3200;2020;151;132
+312;293;1379;41;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2011;165;132
+313;293;1379;41;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2015;165;132
+314;294;1379;48;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2400;2017;503;132
+315;294;1379;48;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3400;2008;503;132
+316;294;1379;48;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3400;2011;503;132
+317;295;1388;21;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta;ALCOHOL;1000;2020;229;131
+318;295;1388;21;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;2005;229;131
+319;296;1388;26;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;1991;191;131
+320;299;1388;47;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;327;131
+321;301;1388;54;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2000;175;131
+322;302;1388;61;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2000;141;131
+323;303;1388;63;1;0;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;99999;9999;128;131
+324;303;1388;63;1;0;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;99999;9999;128;131
+325;304;1388;65;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2005;118;131
+326;305;1401;6;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2011;112;121
+327;307;1401;11;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1700;1992;217;121
+328;308;1401;14;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2004;124;121
+329;309;1401;42;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;361;121
+330;309;1401;42;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;361;121
+331;310;1401;43;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2800;1998;177;121
+332;311;1401;44;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1995;416;121
+333;311;1401;44;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2021;416;121
+334;312;1401;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;123;1982;186;121
+335;312;1401;49;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1700;2009;186;121
+336;314;1447;13;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1992;1621;131
+337;315;1447;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2019;1389;131
+338;316;1494;18;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2020;1671;131
+339;317;1494;21;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2022;1239;131
+340;318;1494;36;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2020;505;131
+341;318;1494;36;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;505;131
+342;318;1494;36;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;505;131
+343;319;1535;2;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2007;13;112
+344;319;1535;2;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;13;112
+345;320;1535;3;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2014;9;112
+346;320;1535;3;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2014;9;112
+347;322;1535;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;9;112
+348;324;1541;7;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3200;2007;399;131
+349;325;1541;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;431;131
+350;326;1541;18;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2004;333;131
+351;326;1541;18;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;333;131
+352;327;1541;29;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2010;348;131
+353;327;1541;29;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1700;2008;348;131
+354;328;1541;37;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;408;131
+355;328;1541;37;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2006;408;131
+356;329;1541;57;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2020;250;131
+357;330;1541;60;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2015;134;131
+358;331;1558;3;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2200;2015;548;132
+359;332;1577;1;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2020;393;121
+360;332;1577;1;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;4000;2017;393;121
+361;332;1577;1;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;4000;2020;393;121
+362;334;1577;8;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;4;Flex;FLEX;99999;2011;167;121
+363;335;1577;16;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2005;239;121
+364;337;1577;45;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;443;121
+365;340;1633;18;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;246;321
+366;341;1633;34;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2003;391;321
+367;342;1633;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2005;127;321
+368;345;1633;54;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;303;321
+369;346;1654;4;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;161;311
+370;352;1654;24;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3200;1997;82;311
+371;352;1654;24;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;2015;82;311
+372;353;1654;33;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;178;311
+373;354;1654;34;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2004;99;311
+374;355;1654;41;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1991;257;311
+375;358;1673;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1989;223;321
+376;358;1673;9;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;223;321
+377;360;1673;26;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2400;2007;464;321
+378;361;1673;31;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2016;262;321
+379;362;1673;36;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2019;197;321
+380;363;1673;38;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2012;711;321
+381;364;1673;40;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;701;321
+382;364;1673;40;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2018;701;321
+383;366;1673;77;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2015;464;321
+384;367;1695;3;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;4;332
+385;368;1695;4;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2007;3;332
+386;372;1695;15;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;6;332
+387;372;1695;15;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2020;6;332
+388;373;1695;16;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2012;2;332
+389;373;1695;16;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2000;2;332
+390;374;1695;18;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1997;5;332
+391;374;1695;18;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;2015;5;332
+392;375;1695;27;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1100;2017;4;332
+393;378;1695;58;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;5;332
+394;378;1695;58;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;5;332
+395;378;1695;58;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2019;5;332
+396;379;1704;12;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;579;331
+397;379;1704;12;1;0;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;125;2016;579;331
+398;383;1727;17;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2016;213;321
+399;384;1727;20;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2002;252;321
+400;384;1727;20;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;252;321
+401;385;1727;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2017;440;321
+402;386;1727;49;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;382;321
+403;386;1727;49;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;382;321
+404;386;1727;49;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2002;382;321
+405;387;1727;69;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2001;305;321
+406;388;1743;9;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;2000;2018;601;312
+407;389;1743;21;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;508;312
+408;391;1743;24;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;526;312
+409;392;1743;25;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;366;312
+410;394;1743;43;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2016;99;312
+411;394;1743;43;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;99;312
+412;400;1786;2;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;212;321
+413;400;1786;2;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1997;212;321
+414;401;1786;5;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;2009;240;321
+415;401;1786;5;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;2008;240;321
+416;401;1786;5;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;2012;240;321
+417;402;1786;24;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;1998;168;321
+418;409;1822;8;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;650;1990;196;311
+419;410;1822;30;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;401;311
+420;410;1822;30;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;118;2014;401;311
+421;413;1822;71;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;130;311
+422;413;1822;71;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;130;311
+423;414;1905;37;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1990;277;131
+424;415;1905;51;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2012;891;131
+425;415;1905;51;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2011;891;131
+426;417;1905;62;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;2015;370;131
+427;417;1905;62;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;370;131
+428;417;1905;62;1;0;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2016;370;131
+429;417;1905;62;1;0;4;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;370;131
+430;419;1929;40;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;460;121
+431;419;1929;40;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1994;460;121
+432;421;1929;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1999;287;121
+433;421;1929;46;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;287;121
+434;421;1929;46;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;287;121
+435;421;1929;46;1;0;4;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2016;287;121
+436;424;1929;66;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;343;121
+437;425;1929;74;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;233;121
+438;426;1965;4;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;335;321
+439;427;1965;42;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2002;619;321
+440;429;1972;1;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2006;131;331
+441;430;1972;15;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2007;128;331
+442;433;1972;20;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2003;66;331
+443;434;1972;23;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2010;114;331
+444;435;1972;37;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;132;331
+445;435;1972;37;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2013;132;331
+446;436;1972;41;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2005;97;331
+447;436;1972;41;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2013;97;331
+448;437;1993;4;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2002;2008;393;312
+449;437;1993;4;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2014;393;312
+450;437;1993;4;1;0;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2000;393;312
+451;438;1993;11;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2012;458;312
+452;440;1993;46;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;266;312
+453;441;1993;55;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2019;563;312
+454;441;1993;55;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2002;563;312
+455;442;2025;5;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2011;318;131
+456;443;2025;8;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2018;166;131
+457;443;2025;8;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2013;166;131
+458;444;2025;9;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2009;153;131
+459;445;2025;17;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;301;131
+460;446;2025;28;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;295;131
+461;447;2025;31;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2014;214;131
+462;447;2025;31;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;2001;214;131
+463;447;2025;31;1;0;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1985;214;131
+464;448;2025;38;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;2010;343;131
+465;450;2043;52;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2011;99;111
+466;450;2043;52;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2007;99;111
+467;451;2043;57;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;357;111
+468;453;2043;68;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2016;214;111
+469;456;2068;13;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2011;510;131
+470;456;2068;13;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;510;131
+471;457;2068;51;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;2006;609;131
+472;458;2068;57;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2007;320;131
+473;459;2089;2;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;434;121
+474;460;2089;10;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2015;763;121
+475;461;2089;11;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2019;282;121
+476;461;2089;11;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2017;282;121
+477;464;2089;35;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;146;121
+478;465;2089;38;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;443;121
+479;466;2126;4;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;147;322
+480;469;2126;18;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2000;241;322
+481;470;2126;19;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2015;187;322
+482;470;2126;19;1;0;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1997;187;322
+483;471;2126;20;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;144;322
+484;471;2126;20;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;144;322
+485;472;2126;54;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1300;2003;113;322
+486;473;2126;56;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;301;322
+487;474;2126;60;1;0;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2015;45;322
+488;475;2126;65;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1997;217;322
+489;476;2148;6;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;1338;231
+490;477;2148;61;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;601;231
+491;477;2148;61;1;0;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;601;231
+492;478;2148;65;1;0;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2019;677;231
+493;479;2168;3;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;128;312
+494;479;2168;3;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2014;128;312
+495;480;2168;11;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;119;312
+496;480;2168;11;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;119;312
+497;484;2168;34;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;443;312
+498;484;2168;34;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;443;312
+499;485;2168;36;1;0;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;411;312
+500;485;2168;36;1;0;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;550;2019;411;312
+501;487;2168;58;1;0;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;163;312
+502;489;19274;14;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;187;2111
+503;490;19274;19;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;215;2111
+504;490;19274;19;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;215;2111
+505;495;19274;45;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;92;2111
+506;495;19274;45;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;92;2111
+507;496;19274;62;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;176;2111
+508;498;19343;8;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2000;428;2122
+509;499;19343;16;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1998;265;2122
+510;503;19343;50;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2014;292;2122
+511;506;19352;7;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2011;283;2112
+512;507;19352;11;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;178;2112
+513;507;19352;11;1;1102;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;200;2016;178;2112
+514;507;19352;11;1;1102;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;178;2112
+515;508;19352;13;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2008;190;2112
+516;508;19352;13;1;1102;2;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;99999;2011;190;2112
+517;510;19352;25;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;112;2112
+518;512;19352;48;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;361;2112
+519;512;19352;48;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;361;2112
+520;513;19352;69;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;432;2112
+521;514;19353;10;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;748;2121
+522;514;19353;10;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;748;2121
+523;518;19353;59;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1990;424;2121
+524;524;19378;8;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;9999;215;2131
+525;528;19378;48;1;1102;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2020;218;2131
+526;529;19378;50;1;1102;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2018;384;2131
+527;530;19378;53;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;1996;130;2131
+528;531;19378;74;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1600;2014;284;2131
+529;532;19393;2;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;175;2111
+530;532;19393;2;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;2000;175;2111
+531;533;19393;23;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2006;174;2111
+532;533;19393;23;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3200;1998;174;2111
+533;534;19393;33;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;1979;220;2111
+534;534;19393;33;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2002;220;2111
+535;535;19393;34;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;326;2111
+536;537;19393;60;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2006;269;2111
+537;537;19393;60;1;1102;2;3;Camion; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;99999;9999;269;2111
+538;537;19393;60;1;1102;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;269;2111
+539;540;19418;15;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2016;72;2132
+540;540;19418;15;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2016;72;2132
+541;541;19418;25;1;1102;1;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3000;2013;204;2132
+542;541;19418;25;1;1102;2;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3000;2015;204;2132
+543;543;19418;36;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;131;2132
+544;543;19418;36;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;131;2132
+545;543;19418;36;1;1102;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;9999;131;2132
+546;543;19418;36;1;1102;4;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;131;2132
+547;543;19418;36;1;1102;5;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;131;2132
+548;544;19418;43;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2018;54;2132
+549;545;19418;44;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;152;2132
+550;546;19418;49;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2014;359;2132
+551;546;19418;49;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2007;359;2132
+552;546;19418;49;1;1102;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;359;2132
+553;549;19479;26;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2021;312;2121
+554;550;19479;38;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2004;184;2121
+555;551;19479;55;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2019;308;2121
+556;552;19479;59;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;220;2015;498;2121
+557;554;19479;87;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2006;362;2121
+558;554;19479;87;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2001;362;2121
+559;555;19479;92;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2016;325;2121
+560;556;19482;10;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;286;2131
+561;556;19482;10;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;286;2131
+562;559;19482;19;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2021;215;2131
+563;559;19482;19;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;215;2131
+564;561;19482;31;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;115;2131
+565;563;19482;55;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;227;2131
+566;563;19482;55;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;227;2131
+567;564;19482;60;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;405;2131
+568;565;19482;62;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;681;2131
+569;566;19498;25;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1999;413;2122
+570;566;19498;25;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;413;2122
+571;566;19498;25;1;1102;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;413;2122
+572;567;19498;27;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;196;2122
+573;568;19498;40;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2017;561;2122
+574;569;19498;64;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;5000;2019;423;2122
+575;570;19498;77;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;1996;494;2122
+576;570;19498;77;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;494;2122
+577;574;19538;2;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2018;428;2111
+578;574;19538;2;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;428;2111
+579;576;19538;27;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2013;115;2111
+580;578;19538;48;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;153;2111
+581;579;19538;49;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2005;110;2111
+582;581;19562;9;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;192;2121
+583;582;19562;12;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;334;2121
+584;584;19562;31;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1998;514;2121
+585;586;19562;36;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;236;2121
+586;589;19633;12;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;154;2211
+587;591;19633;25;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;212;2211
+588;592;19633;45;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;179;2211
+589;594;19633;81;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2014;227;2211
+590;600;19663;53;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2012;461;2212
+591;601;19663;57;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2016;252;2212
+592;601;19663;57;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2015;252;2212
+593;602;19663;59;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;228;2212
+594;602;19663;59;1;1102;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;1500;2019;228;2212
+595;602;19663;59;1;1102;3;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;1500;2020;228;2212
+596;605;19663;80;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;660;2212
+597;605;19663;80;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2010;660;2212
+598;606;19722;9;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;494;2212
+599;607;19722;27;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1998;207;2212
+600;609;19722;54;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;715;2212
+601;610;19722;61;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;3; ;2;Nafta; ;3000;1999;658;2212
+602;612;19722;82;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1992;597;2212
+603;613;19726;5;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;305;2222
+604;614;19726;21;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;191;2222
+605;615;19726;36;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;293;2222
+606;616;19726;37;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;289;2222
+607;618;19726;46;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2019;179;2222
+608;620;19726;107;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;550;2010;459;2222
+609;621;19726;109;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;1996;401;2222
+610;622;19749;4;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2002;174;2231
+611;624;19749;17;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2002;130;2231
+612;627;19751;4;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;483;2221
+613;628;19751;26;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;129;2221
+614;628;19751;26;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;175;2016;129;2221
+615;629;19751;27;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;172;2221
+616;631;19751;50;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1996;361;2221
+617;631;19751;50;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1996;361;2221
+618;633;19751;55;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;378;2221
+619;635;19795;2;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2005;298;2211
+620;635;19795;2;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;120;2003;298;2211
+621;636;19795;15;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;193;2211
+622;636;19795;15;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;193;2211
+623;636;19795;15;1;1102;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;193;2211
+624;637;19795;23;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;1;Diesel; ;99999;2011;284;2211
+625;638;19795;24;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;353;2211
+626;639;19795;26;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;352;2211
+627;640;19795;27;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2001;221;2211
+628;640;19795;27;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1994;221;2211
+629;641;19795;34;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;183;2211
+630;641;19795;34;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;183;2211
+631;641;19795;34;1;1102;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;183;2211
+632;642;19795;38;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2002;209;2211
+633;642;19795;38;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2009;209;2211
+634;642;19795;38;1;1102;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2009;209;2211
+635;646;19801;40;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;218;2212
+636;647;19801;42;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;259;2212
+637;648;19801;45;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;417;2212
+638;649;19801;48;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;175;2212
+639;650;19801;60;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;1995;274;2212
+640;650;19801;60;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;274;2212
+641;653;19815;11;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;560;2111
+642;653;19815;11;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;1998;560;2111
+643;655;19815;48;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1994;72;2111
+644;657;19815;71;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;246;2111
+645;657;19815;71;1;1102;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;9999;246;2111
+646;659;19833;13;2;1102;1;4;Moto; ;2;Moto - MotoCarro;3; ;2;Nafta; ;125;2018;597;2112
+647;660;19833;22;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;331;2112
+648;660;19833;22;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;331;2112
+649;661;19833;29;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;487;2112
+650;661;19833;29;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;487;2112
+651;663;19833;55;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3000;1997;362;2112
+652;665;19833;65;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;162;2112
+653;666;19835;1;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2002;425;2121
+654;666;19835;1;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2002;425;2121
+655;669;19835;31;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;329;2121
+656;671;19835;66;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;281;2121
+657;672;19865;19;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1994;89;2122
+658;676;19865;51;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;400;2122
+659;676;19865;51;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1998;400;2122
+660;677;19865;52;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2014;112;2122
+661;678;19865;54;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2015;383;2122
+662;679;19914;29;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;277;2121
+663;680;19914;31;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;295;2121
+664;681;19914;42;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2012;743;2121
+665;682;19914;61;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;232;2121
+666;682;19914;61;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2014;232;2121
+667;683;19914;65;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2010;390;2121
+668;683;19914;65;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;390;2121
+669;683;19914;65;1;1102;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2016;390;2121
+670;684;19914;70;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;132;2121
+671;685;19914;73;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2013;183;2121
+672;686;19914;77;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;131;2121
+673;687;19917;6;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;305;2132
+674;687;19917;6;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2021;305;2132
+675;688;19917;11;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2004;242;2132
+676;688;19917;11;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2008;242;2132
+677;692;19917;63;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;116;2132
+678;693;19917;66;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;378;2132
+679;694;19917;72;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;1998;186;2132
+680;695;19963;9;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1984;481;2222
+681;697;19963;19;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;143;2222
+682;698;19963;20;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;102;2222
+683;700;19963;34;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;375;2222
+684;701;19963;37;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;241;2222
+685;701;19963;37;1;1102;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1998;241;2222
+686;704;19997;1;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;36;2231
+687;1158;19997;24;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;24;2231
+688;1161;19997;54;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2008;36;2231
+689;1162;19997;69;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;28;2231
+690;1162;19997;69;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;120;9999;28;2231
+691;1163;20011;22;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1999;276;2212
+692;1163;20011;22;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;276;2212
+693;1166;20011;76;1;1102;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;1999;685;2212
+694;1167;20011;77;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2001;435;2212
+695;1168;20011;80;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;319;2212
+696;1169;20011;98;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;499;2212
+697;1170;20011;111;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;750;2212
+698;1173;20017;13;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;613;2221
+699;1174;20017;16;1;1102;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;145;2221
+700;1176;20017;40;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;100;2011;398;2221
+701;1176;20017;40;1;1102;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;9999;398;2221
+702;1180;20017;73;1;1102;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2002;145;2221
+703;1181;20059;12;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2007;466;3131
+704;1181;20059;12;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1990;466;3131
+705;1182;20059;16;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2019;748;3131
+706;1182;20059;16;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;748;3131
+707;1182;20059;16;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;748;3131
+708;1183;20059;17;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;782;3131
+709;1183;20059;17;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2010;782;3131
+710;1184;20059;36;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;354;3131
+711;1185;20059;48;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;763;3131
+712;1186;20059;53;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;1548;3131
+713;1187;20093;8;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2014;1052;3132
+714;1187;20093;8;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2011;1052;3132
+715;1188;20093;12;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3600;2008;533;3132
+716;1188;20093;12;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2016;533;3132
+717;1189;20093;22;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2014;412;3132
+718;1190;20093;35;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2002;833;3132
+719;1190;20093;35;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2007;833;3132
+720;1191;20093;69;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2012;373;3132
+721;1192;20093;70;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;1369;3132
+722;1192;20093;70;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2012;1369;3132
+723;1193;20093;75;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2012;1210;3132
+724;1193;20093;75;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2017;1210;3132
+725;1193;20093;75;1;1103;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2400;2019;1210;3132
+726;1194;20115;14;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;543;3131
+727;1195;20115;25;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;870;3131
+728;1196;20115;64;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;956;3131
+729;1196;20115;64;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;956;3131
+730;1197;20153;5;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1998;148;3122
+731;1197;20153;5;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2000;148;3122
+732;1198;20153;14;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;9999;203;3122
+733;1199;20153;16;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2003;371;3122
+734;1199;20153;16;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2019;371;3122
+735;1200;20153;30;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2012;151;3122
+736;1201;20153;31;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;276;3122
+737;1201;20153;31;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;276;3122
+738;1201;20153;31;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2005;276;3122
+739;1202;20153;51;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1999;311;3122
+740;1202;20153;51;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;600;2005;311;3122
+741;1203;20153;54;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1980;177;3122
+742;1204;20153;60;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;247;3122
+743;1204;20153;60;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;247;3122
+744;1206;20154;15;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;643;3131
+745;1210;20154;30;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2005;602;3131
+746;1211;20188;7;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2009;300;3131
+747;1211;20188;7;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;300;3131
+748;1211;20188;7;1;1103;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;300;3131
+749;1211;20188;7;1;1103;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;300;3131
+750;1214;20188;17;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;218;3131
+751;1214;20188;17;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;218;3131
+752;1217;20188;24;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2019;240;3131
+753;1217;20188;24;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;240;3131
+754;1218;20188;30;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;371;3131
+755;1219;20188;39;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;1999;167;3131
+756;1221;20228;7;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;99999;9999;430;3131
+757;1222;20228;23;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2007;364;3131
+758;1222;20228;23;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;170;9999;364;3131
+759;1223;20228;29;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1991;420;3131
+760;1223;20228;29;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2010;420;3131
+761;1223;20228;29;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2003;420;3131
+762;1224;20228;32;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2005;1134;3131
+763;1228;20228;52;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;439;3131
+764;1229;20259;13;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;1164;3131
+765;1230;20259;23;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;760;3131
+766;1234;20262;14;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2008;120;3111
+767;1235;20262;15;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1999;135;3111
+768;1236;20262;23;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;99999;9999;135;3111
+769;1240;20300;2;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2012;311;3131
+770;1241;20300;14;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;482;3131
+771;1241;20300;14;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;482;3131
+772;1241;20300;14;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2500;2009;482;3131
+773;1242;20300;18;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2001;615;3131
+774;1242;20300;18;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3600;2012;615;3131
+775;1243;20300;25;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;405;3131
+776;1244;20300;26;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;1027;3131
+777;1245;20303;4;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2012;354;3121
+778;1246;20303;7;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1991;174;3121
+779;1246;20303;7;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2016;174;3121
+780;1246;20303;7;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2008;174;3121
+781;1246;20303;7;1;1103;4;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;174;3121
+782;1246;20303;7;1;1103;5;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;174;3121
+783;1249;20303;32;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;238;3121
+784;1251;20303;38;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;174;3121
+785;1255;20317;30;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;420;3132
+786;1255;20317;30;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2004;420;3132
+787;1258;20343;5;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;9999;228;3131
+788;1259;20343;7;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;134;3131
+789;1259;20343;7;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;134;3131
+790;1260;20343;9;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;374;3131
+791;1261;20343;12;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1994;459;3131
+792;1261;20343;12;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;459;3131
+793;1263;20343;25;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;383;3131
+794;1265;20343;32;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1995;811;3131
+795;1266;20343;43;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;389;3131
+796;1267;20343;53;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;486;3131
+797;1268;20380;6;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;245;3122
+798;1269;20380;21;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;150;3122
+799;1273;20380;44;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2017;297;3122
+800;1274;20380;58;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2001;292;3122
+801;1274;20380;58;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2003;292;3122
+802;1274;20380;58;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;292;3122
+803;1275;20380;59;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;345;3122
+804;1276;20399;1;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;28;3112
+805;1277;20399;6;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;20;3112
+806;1278;20399;8;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;2006;41;3112
+807;1279;20399;11;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2006;14;3112
+808;1280;20399;18;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;37;3112
+809;1280;20399;18;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;37;3112
+810;1281;20399;38;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;350;2012;23;3112
+811;1282;20399;40;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;14;3112
+812;1283;20399;56;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2002;15;3112
+813;1283;20399;56;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;15;3112
+814;1284;20399;60;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;2500;1999;39;3112
+815;1287;20427;71;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2001;1511;3121
+816;1289;20441;23;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2018;2275;3131
+817;1289;20441;23;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2010;2275;3131
+818;1289;20441;23;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;4;Flex;FLEX;1600;2008;2275;3131
+819;1290;20441;61;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1998;2588;3131
+820;1290;20441;61;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2001;2588;3131
+821;1291;20442;11;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;99999;9999;21;3112
+822;1292;20442;13;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;26;3112
+823;1293;20442;14;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;28;3112
+824;1294;20442;18;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1999;34;3112
+825;1296;20442;20;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;16;3112
+826;1297;20442;31;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2007;19;3112
+827;1298;20442;32;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;1995;9;3112
+828;1301;20454;50;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;256;3111
+829;1304;20454;72;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;131;3111
+830;1305;20454;73;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;127;3111
+831;1306;20454;74;1;1103;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2011;104;3111
+832;1306;20454;74;1;1103;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;104;3111
+833;1306;20454;74;1;1103;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1998;104;3111
+834;1308;20491;4;1;1103;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;402;3131
+835;1309;20491;13;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;317;3131
+836;1309;20491;13;1;1103;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;317;3131
+837;1310;20491;25;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2005;512;3131
+838;1310;20491;25;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2011;512;3131
+839;1310;20491;25;1;1103;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2018;512;3131
+840;1311;20491;30;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2008;794;3131
+841;1311;20491;30;1;1103;2;2;Camioneta; ;1;Auto - Camioneta - Camion;3; ;2;Nafta; ;99999;9999;794;3131
+842;1312;20491;34;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;288;3131
+843;1314;20491;51;1;1103;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2007;631;3131
+844;1316;21323;21;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1500;2001;434;7131
+845;1316;21323;21;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2018;434;7131
+846;1317;21323;25;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2500;2003;653;7131
+847;1317;21323;25;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2000;653;7131
+848;1318;21323;41;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2013;346;7131
+849;1319;21323;49;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;305;7131
+850;1320;21355;8;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2016;325;7132
+851;1320;21355;8;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;325;7132
+852;1320;21355;8;1;1107;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1992;325;7132
+853;1321;21355;16;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;988;7132
+854;1321;21355;16;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2012;988;7132
+855;1322;21355;30;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;527;7132
+856;1324;21359;7;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1998;34;7122
+857;1324;21359;7;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1998;34;7122
+858;1324;21359;7;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;34;7122
+859;1325;21359;12;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;100;7122
+860;1325;21359;12;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1998;100;7122
+861;1326;21359;16;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1998;97;7122
+862;1326;21359;16;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;97;7122
+863;1326;21359;16;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;97;7122
+864;1328;21359;24;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;46;7122
+865;1328;21359;24;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;46;7122
+866;1329;21359;40;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2007;80;7122
+867;1330;21359;46;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;1990;81;7122
+868;1331;21373;8;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2015;274;7131
+869;1332;21373;17;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2004;515;7131
+870;1332;21373;17;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;9999;515;7131
+871;1337;21373;59;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1994;200;7131
+872;1338;21415;6;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;333;7131
+873;1338;21415;6;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2001;333;7131
+874;1338;21415;6;1;1107;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2002;333;7131
+875;1339;21415;7;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2015;226;7131
+876;1339;21415;7;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;226;7131
+877;1340;21415;46;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;757;7131
+878;1342;21415;50;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;368;7131
+879;1342;21415;50;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2006;368;7131
+880;1343;21415;54;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;2008;732;7131
+881;1343;21415;54;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;732;7131
+882;1344;21421;16;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3200;2014;1483;7111
+883;1344;21421;16;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2013;1483;7111
+884;1344;21421;16;1;1107;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2010;1483;7111
+885;1344;21421;16;1;1107;4;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;1483;7111
+886;1345;21421;31;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2003;2537;7111
+887;1346;21421;36;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2003;1533;7111
+888;1347;21464;19;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2011;395;7131
+889;1347;21464;19;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2007;395;7131
+890;1347;21464;19;1;1107;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;395;7131
+891;1347;21464;19;1;1107;4;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2014;395;7131
+892;1348;21464;20;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2013;347;7131
+893;1349;21464;25;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;653;7131
+894;1350;21464;35;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;99999;9999;249;7131
+895;1351;21464;36;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;118;7131
+896;1352;21464;44;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;364;7131
+897;1353;21475;4;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;16;7112
+898;1353;21475;4;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;1976;16;7112
+899;1355;21475;19;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3000;2006;15;7112
+900;1356;21475;28;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;23;7112
+901;1358;21475;49;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2001;13;7112
+902;1359;21475;51;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;24;7112
+903;1360;21475;54;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;20;7112
+904;1360;21475;54;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;20;7112
+905;1360;21475;54;1;1107;3;6;MotoCarro;MOTOCARRO;2;Moto - MotoCarro;2; ;2;Nafta; ;200;9999;20;7112
+906;1361;21522;3;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2022;801;7131
+907;1362;21522;11;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;567;7131
+908;1363;21522;21;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1997;1128;7131
+909;1365;21545;18;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;1998;533;7121
+910;1365;21545;18;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;1998;533;7121
+911;1365;21545;18;1;1107;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1990;533;7121
+912;1369;21545;39;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1993;354;7121
+913;1371;21545;54;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1990;202;7121
+914;1371;21545;54;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;202;7121
+915;1374;21554;24;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1994;122;7122
+916;1374;21554;24;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2006;122;7122
+917;1375;21554;30;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;107;7122
+918;1375;21554;30;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1800;2002;107;7122
+919;1375;21554;30;1;1107;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;107;7122
+920;1377;21554;42;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2021;106;7122
+921;1378;21554;47;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;59;7122
+922;1383;21589;53;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;395;7131
+923;1384;21589;61;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2004;1145;7131
+924;1384;21589;61;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;1145;7131
+925;1385;21589;73;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2008;332;7131
+926;1387;21613;9;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;132;7111
+927;1390;21613;32;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;1986;425;7111
+928;1390;21613;32;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2021;425;7111
+929;1392;21613;59;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;3; ;2;Nafta; ;1500;2001;199;7111
+930;1393;21613;64;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;207;7111
+931;1393;21613;64;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;207;7111
+932;1393;21613;64;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;207;7111
+933;1394;21628;17;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;161;7132
+934;1395;21628;25;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;9999;372;7132
+935;1395;21628;25;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;372;7132
+936;1396;21628;25;2;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;9999;372;7132
+937;1396;21628;25;2;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;372;7132
+938;1397;21628;29;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;271;7132
+939;1397;21628;29;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;271;7132
+940;1398;21628;33;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;231;7132
+941;1399;21628;43;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;2017;140;7132
+942;1400;21628;59;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2015;232;7132
+943;1400;21628;59;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;232;7132
+944;1400;21628;59;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2019;232;7132
+945;1401;21628;61;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2003;206;7132
+946;1401;21628;61;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2004;206;7132
+947;1401;21628;61;1;1107;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;206;7132
+948;1402;21643;5;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2100;1997;218;7131
+949;1403;21643;12;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;404;7131
+950;1404;21643;13;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2008;348;7131
+951;1404;21643;13;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;348;7131
+952;1404;21643;13;1;1107;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;348;7131
+953;1405;21643;18;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;264;7131
+954;1407;21643;32;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;749;7131
+955;1407;21643;32;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1600;2018;749;7131
+956;1408;21643;34;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;214;7131
+957;1408;21643;34;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1995;214;7131
+958;1409;21643;39;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2008;260;7131
+959;1410;21643;44;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2017;463;7131
+960;1411;21685;6;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2005;554;7131
+961;1411;21685;6;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;554;7131
+962;1412;21685;7;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;5;Alcohol;ALCOHOL;1800;2018;722;7131
+963;1413;21685;9;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2001;461;7131
+964;1413;21685;9;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;461;7131
+965;1414;21685;13;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2018;464;7131
+966;1415;21685;26;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2002;175;7131
+967;1415;21685;26;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;175;7131
+968;1416;21685;52;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;453;7131
+969;1416;21685;52;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2018;453;7131
+970;1417;21694;10;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;327;7121
+971;1418;21694;21;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2004;269;7121
+972;1420;21694;74;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;294;7121
+973;1421;21694;75;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2008;579;7121
+974;1421;21694;75;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;579;7121
+975;1421;21694;75;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2012;579;7121
+976;1422;21694;87;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2004;241;7121
+977;1422;21694;87;1;1107;2;6;MotoCarro;MOTOCARRO;2;Moto - MotoCarro;2; ;2;Nafta; ;200;2002;241;7121
+978;1424;21731;12;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2019;204;7131
+979;1431;21792;37;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;5000;1998;212;7131
+980;1431;21792;37;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2008;212;7131
+981;1431;21792;37;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;2018;212;7131
+982;1432;21792;39;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2009;630;7131
+983;1433;21792;40;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2009;421;7131
+984;1433;21792;40;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;421;7131
+985;1434;21792;50;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;230;7131
+986;1435;21792;54;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;962;7131
+987;1436;21792;69;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2006;413;7131
+988;1438;21829;12;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2007;16;7112
+989;1439;21829;13;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;4;Flex;FLEX;1500;2019;15;7112
+990;1439;21829;13;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;15;7112
+991;1440;21829;18;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;10;7112
+992;1440;21829;18;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;10;7112
+993;1440;21829;18;1;1107;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2018;10;7112
+994;1441;21829;36;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1990;11;7112
+995;1442;21829;40;1;1107;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;2002;19;7112
+996;1443;21829;47;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;14;7112
+997;1444;21829;56;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2011;27;7112
+998;1446;21830;36;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;349;7121
+999;1446;21830;36;1;1107;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2006;349;7121
+1000;1447;21830;41;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;592;7121
+1001;1447;21830;41;1;1107;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;592;7121
+1002;1449;21830;45;1;1107;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2019;341;7121
+1003;1449;21830;45;1;1107;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;9999;341;7121
+1004;1450;21830;50;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2000;128;7121
+1005;1451;21830;55;1;1107;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2004;694;7121
+1006;1452;21841;1;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;435;8212
+1007;1453;21841;17;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;171;8212
+1008;1453;21841;17;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;171;8212
+1009;1455;21841;38;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;148;8212
+1010;1456;21841;40;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;224;8212
+1011;1457;21841;68;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2014;455;8212
+1012;1458;21841;76;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2010;220;8212
+1013;1459;21841;89;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;366;8212
+1014;1459;21841;89;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;1997;366;8212
+1015;1461;21888;6;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;177;8212
+1016;1462;21888;9;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;592;8212
+1017;1462;21888;9;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;1;Diesel; ;150;9999;592;8212
+1018;1466;21888;61;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1995;221;8212
+1019;1466;21888;61;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;221;8212
+1020;1467;21907;2;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;19;8231
+1021;1467;21907;2;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;19;8231
+1022;1468;21907;13;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3600;2005;11;8231
+1023;1468;21907;13;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;11;8231
+1024;1470;21907;29;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;4;Flex;FLEX;99999;2011;14;8231
+1025;1472;21907;53;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;10;8231
+1026;1473;21907;54;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;16;8231
+1027;1473;21907;54;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;16;8231
+1028;1473;21907;54;1;1108;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;16;8231
+1029;1474;21907;58;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1997;12;8231
+1030;1474;21907;58;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;12;8231
+1031;1475;21909;18;1;1108;1;3;Camion; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;15000;2019;243;8221
+1032;1477;21909;32;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2003;75;8221
+1033;1477;21909;32;1;1108;2;3;Camion; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2009;75;8221
+1034;1477;21909;32;1;1108;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;75;8221
+1035;1478;21909;35;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;215;8221
+1036;1480;21909;61;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;126;8221
+1037;1481;21909;65;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;166;8221
+1038;1482;21909;72;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2003;99;8221
+1039;1483;21909;74;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;128;8221
+1040;1485;21926;11;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;761;8122
+1041;1486;21926;19;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2015;154;8122
+1042;1486;21926;19;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2020;154;8122
+1043;1489;21926;50;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;276;8122
+1044;1490;21926;93;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2020;286;8122
+1045;1492;21945;28;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;423;8112
+1046;1494;21945;47;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;540;8112
+1047;1495;21945;48;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1800;2004;336;8112
+1048;1496;21945;56;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1300;2003;1084;8112
+1049;1497;21945;85;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2002;181;8112
+1050;1498;21957;1;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;28;8132
+1051;1498;21957;1;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;28;8132
+1052;1499;21957;5;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;36;8132
+1053;1499;21957;5;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;36;8132
+1054;1501;21957;18;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;1995;40;8132
+1055;1501;21957;18;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2016;40;8132
+1056;1501;21957;18;1;1108;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;40;8132
+1057;1502;21957;29;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;31;8132
+1058;1502;21957;29;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2003;31;8132
+1059;1503;21957;30;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2014;18;8132
+1060;1505;21977;3;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1998;398;8111
+1061;1506;21977;7;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2015;198;8111
+1062;1507;21977;10;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2014;237;8111
+1063;1507;21977;10;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;237;8111
+1064;1508;21977;13;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;183;8111
+1065;1508;21977;13;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2003;183;8111
+1066;1509;21977;26;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;1991;490;8111
+1067;1509;21977;26;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1100;2013;490;8111
+1068;1510;21977;30;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2000;315;8111
+1069;1510;21977;30;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;120;2010;315;8111
+1070;1511;21977;37;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1996;190;8111
+1071;1512;21977;56;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;120;9999;257;8111
+1072;1514;21999;22;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;7;8132
+1073;1515;21999;29;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;21;8132
+1074;1515;21999;29;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1998;21;8132
+1075;1516;21999;34;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;85;8132
+1076;1516;21999;34;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2400;2017;85;8132
+1077;1517;21999;35;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;85;8132
+1078;1518;21999;36;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2600;2002;19;8132
+1079;1518;21999;36;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;2000;19;8132
+1080;1519;21999;39;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;45;8132
+1081;1519;21999;39;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;200;2002;45;8132
+1082;1519;21999;39;1;1108;3;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1000;2019;45;8132
+1083;1520;21999;44;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;27;8132
+1084;1521;21999;47;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;34;8132
+1085;1523;22002;12;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1998;203;8122
+1086;1524;22002;21;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2007;79;8122
+1087;1525;22002;26;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1700;1990;77;8122
+1088;1527;22002;35;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;189;8122
+1089;1527;22002;35;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;1998;189;8122
+1090;1528;22002;44;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;134;8122
+1091;1529;22002;45;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;192;8122
+1092;1530;22002;47;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;157;8122
+1093;1531;22006;1;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1990;446;8112
+1094;1531;22006;1;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2001;446;8112
+1095;1533;22006;8;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2001;241;8112
+1096;1534;22006;15;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2014;160;8112
+1097;1537;22006;55;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1995;262;8112
+1098;1537;22006;55;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2017;262;8112
+1099;1538;22017;1;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1984;117;8121
+1100;1539;22017;5;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;2007;115;8121
+1101;1539;22017;5;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2700;2015;115;8121
+1102;1540;22017;6;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2005;92;8121
+1103;1540;22017;6;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2500;1996;92;8121
+1104;1541;22017;7;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;137;8121
+1105;1542;22017;9;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;81;8121
+1106;1543;22017;18;1;1108;1;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3200;1979;98;8121
+1107;1544;22017;35;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2014;315;8121
+1108;1545;22017;36;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;79;8121
+1109;1545;22017;36;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;79;8121
+1110;1546;22017;45;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;49;8121
+1111;1547;22035;69;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;515;8131
+1112;1549;22040;19;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1995;305;8222
+1113;1550;22040;21;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;109;8222
+1114;1550;22040;21;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;109;8222
+1115;1550;22040;21;1;1108;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;109;8222
+1116;1551;22040;22;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;192;8222
+1117;1553;22040;39;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1991;195;8222
+1118;1556;22058;14;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;301;8211
+1119;1558;22058;41;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;159;8211
+1120;1559;22058;48;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2006;603;8211
+1121;1562;22058;67;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;366;8211
+1122;1564;22089;32;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;9999;214;8121
+1123;1565;22089;34;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;238;8121
+1124;1565;22089;34;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2400;2011;238;8121
+1125;1566;22089;40;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;296;8121
+1126;1566;22089;40;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1988;296;8121
+1127;1567;22089;43;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;231;8121
+1128;1568;22089;46;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2000;190;8121
+1129;1568;22089;46;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2016;190;8121
+1130;1569;22101;31;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2002;12;8232
+1131;1569;22101;31;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;12;8232
+1132;1570;22101;37;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2002;19;8232
+1133;1572;22101;45;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1998;13;8232
+1134;1574;22101;58;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;18;8232
+1135;1576;22121;11;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2016;563;8212
+1136;1578;22121;46;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;9999;239;8212
+1137;1580;22121;55;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2000;589;8212
+1138;1580;22121;55;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2009;589;8212
+1139;1581;22121;62;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2017;103;8212
+1140;1583;22121;73;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;629;8212
+1141;1584;22133;9;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1987;151;8111
+1142;1584;22133;9;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;151;8111
+1143;1585;22133;66;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2021;327;8111
+1144;1585;22133;66;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;327;8111
+1145;1587;22135;7;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2014;76;8131
+1146;1587;22135;7;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2013;76;8131
+1147;1588;22135;8;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2014;51;8131
+1148;1588;22135;8;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;51;8131
+1149;1589;22135;9;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2021;53;8131
+1150;1593;22135;57;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2011;168;8131
+1151;1594;22135;60;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1600;1995;82;8131
+1152;1594;22135;60;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2009;82;8131
+1153;1595;22161;21;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2006;273;8112
+1154;1596;22161;29;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2017;416;8112
+1155;1597;22161;66;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2800;1988;526;8112
+1156;1598;22161;90;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;502;8112
+1157;1599;22190;2;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;27;8231
+1158;1601;22190;22;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1998;16;8231
+1159;1601;22190;22;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;16;8231
+1160;1601;22190;22;1;1108;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;16;8231
+1161;1601;22190;22;1;1108;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;16;8231
+1162;1602;22190;28;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;10;8231
+1163;1603;22190;31;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;14;8231
+1164;1605;22190;50;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;27;8231
+1165;1605;22190;50;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;27;8231
+1166;1606;22190;54;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;21;8231
+1167;1607;22190;60;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;18;8231
+1168;1612;22191;45;1;1108;1;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3500;1991;117;8221
+1169;1612;22191;45;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;117;8221
+1170;1613;22191;48;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1993;77;8221
+1171;1615;22191;56;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;51;8221
+1172;1617;22234;15;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;193;8212
+1173;1619;22234;28;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;93;8212
+1174;1620;22234;33;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;281;8212
+1175;1621;22234;37;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1994;392;8212
+1176;1622;22234;42;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2017;165;8212
+1177;1623;22234;59;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2003;465;8212
+1178;1624;22234;60;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;117;8212
+1179;1625;22234;61;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2016;182;8212
+1180;1626;22235;9;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;112;8222
+1181;1626;22235;9;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;112;8222
+1182;1627;22235;12;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;201;8222
+1183;1630;22235;18;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2002;193;8222
+1184;1630;22235;18;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;193;8222
+1185;1630;22235;18;1;1108;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;193;8222
+1186;1630;22235;18;1;1108;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;193;8222
+1187;1630;22235;18;1;1108;5;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;193;8222
+1188;1631;22235;23;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;353;8222
+1189;1632;22235;38;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;118;8222
+1190;1633;22235;60;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;9999;150;8222
+1191;1634;22235;74;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;133;8222
+1192;1634;22235;74;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;133;8222
+1193;1637;22250;21;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;391;8211
+1194;1637;22250;21;1;1108;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2006;391;8211
+1195;1638;22250;36;1;1108;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2014;198;8211
+1196;1639;22250;41;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1989;552;8211
+1197;1640;22250;54;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;170;8211
+1198;1641;22250;74;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1998;641;8211
+1199;1641;22250;74;1;1108;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2000;641;8211
+1200;1644;22252;16;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;7;8232
+1201;1644;22252;16;1;1108;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2006;7;8232
+1202;1645;22252;18;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1999;14;8232
+1203;1647;22252;25;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;16;8232
+1204;1648;22252;33;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2000;8;8232
+1205;1650;22252;49;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2000;9;8232
+1206;1651;22252;52;1;1108;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;13;8232
+1207;1652;22252;61;1;1108;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;7;8232
+1208;1653;22268;3;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2010;231;9212
+1209;1654;22268;19;1;1109;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2021;169;9212
+1210;1656;22268;36;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2021;119;9212
+1211;1657;22268;44;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;3; ;2;Nafta; ;1500;2002;267;9212
+1212;1658;22268;52;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;499;9212
+1213;1661;22268;65;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2003;351;9212
+1214;1661;22268;65;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;351;9212
+1215;1661;22268;65;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2000;351;9212
+1216;1662;22272;16;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;162;9232
+1217;1663;22272;21;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;1986;58;9232
+1218;1664;22272;35;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2018;87;9232
+1219;1666;22287;29;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;6;Electrico;ELECTRICO;2000;2018;24;9231
+1220;1666;22287;29;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2014;24;9231
+1221;1667;22287;45;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2700;2019;30;9231
+1222;1667;22287;45;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;30;9231
+1223;1667;22287;45;1;1109;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2016;30;9231
+1224;1668;22287;57;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;3; ;1;Diesel; ;3000;2020;101;9231
+1225;1668;22287;57;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;101;9231
+1226;1669;22287;61;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;29;9231
+1227;1669;22287;61;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2600;2021;29;9231
+1228;1670;22287;68;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2018;36;9231
+1229;1670;22287;68;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2020;36;9231
+1230;1671;22287;71;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2019;13;9231
+1231;1671;22287;71;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;13;9231
+1232;1672;22296;4;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2005;355;9222
+1233;1673;22296;10;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;9999;845;9222
+1234;1674;22296;27;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2017;487;9222
+1235;1676;22296;29;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;618;9222
+1236;1677;22296;33;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;414;9222
+1237;1677;22296;33;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;120;2016;414;9222
+1238;1678;22296;37;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2400;1991;171;9222
+1239;1678;22296;37;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2013;171;9222
+1240;1679;22296;54;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2020;309;9222
+1241;1680;22307;1;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2008;61;9221
+1242;1680;22307;1;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2007;61;9221
+1243;1680;22307;1;1;1109;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2007;61;9221
+1244;1684;22307;40;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;125;9221
+1245;1686;22307;43;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2400;2010;71;9221
+1246;1687;22307;46;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;26;9221
+1247;1688;22307;50;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2018;132;9221
+1248;1688;22307;50;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2013;132;9221
+1249;1689;22307;57;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;165;9221
+1250;1689;22307;57;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;165;9221
+1251;1690;22315;11;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;187;9232
+1252;1690;22315;11;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1999;187;9232
+1253;1691;22315;20;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;46;9232
+1254;1692;22315;22;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;81;9232
+1255;1694;22315;34;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;115;9232
+1256;1694;22315;34;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;115;9232
+1257;1695;22315;45;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;72;9232
+1258;1695;22315;45;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;1987;72;9232
+1259;1695;22315;45;1;1109;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;9999;72;9232
+1260;1696;22315;50;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1999;102;9232
+1261;1697;22321;8;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;100;9211
+1262;1697;22321;8;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;100;9211
+1263;1698;22321;11;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;90;9211
+1264;1700;22321;19;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2005;146;9211
+1265;1700;22321;19;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;146;9211
+1266;1701;22321;22;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;153;9211
+1267;1702;22321;38;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;68;9211
+1268;1703;22321;73;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2013;136;9211
+1269;1703;22321;73;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1400;2007;136;9211
+1270;1704;22342;10;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3200;1998;439;9212
+1271;1704;22342;10;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;439;9212
+1272;1705;22342;11;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;1996;72;9212
+1273;1708;22342;31;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;175;9212
+1274;1709;22342;36;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;550;9999;668;9212
+1275;1710;22342;40;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;105;9212
+1276;1713;22388;22;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;288;9212
+1277;1713;22388;22;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;288;9212
+1278;1715;22388;33;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;229;9212
+1279;1715;22388;33;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;229;9212
+1280;1716;22388;36;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;260;9212
+1281;1718;22388;40;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;50;2010;127;9212
+1282;1719;22388;47;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;2002;283;9212
+1283;1720;22388;58;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;460;9212
+1284;1721;22395;6;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;201;9222
+1285;1721;22395;6;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;201;9222
+1286;1722;22395;7;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;1990;243;9222
+1287;1722;22395;7;1;1109;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2019;243;9222
+1288;1726;22395;41;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;332;9222
+1289;1726;22395;41;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2019;332;9222
+1290;1727;22395;42;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;383;9222
+1291;1727;22395;42;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1992;383;9222
+1292;1727;22395;42;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;383;9222
+1293;1728;22395;44;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2008;460;9222
+1294;1729;22395;58;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3000;2000;299;9222
+1295;1730;22445;2;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1996;221;9212
+1296;1731;22445;11;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;334;9212
+1297;1732;22445;12;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2013;108;9212
+1298;1733;22445;14;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;429;9212
+1299;1734;22445;22;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;410;9212
+1300;1735;22445;24;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;133;9212
+1301;1736;22445;34;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2015;107;9212
+1302;1736;22445;34;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;107;9212
+1303;1737;22445;42;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1999;236;9212
+1304;1740;22515;18;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;1999;638;9112
+1305;1741;22515;24;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta;COMBUSTIBLE SUPER;150;2020;147;9112
+1306;1742;22515;30;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1985;238;9112
+1307;1742;22515;30;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2007;238;9112
+1308;1744;22515;56;1;1109;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;9999;169;9112
+1309;1745;22515;58;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;331;9112
+1310;1745;22515;58;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;331;9112
+1311;1745;22515;58;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;331;9112
+1312;1746;22515;62;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2021;177;9112
+1313;1749;22525;20;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2019;701;9122
+1314;1751;22525;32;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;512;9122
+1315;1752;22525;35;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;353;9122
+1316;1753;22525;86;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2001;436;9122
+1317;1755;22529;19;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;219;9111
+1318;1756;22529;30;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;311;9111
+1319;1757;22529;33;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;235;9111
+1320;1758;22529;34;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;188;9111
+1321;1759;22529;49;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;9999;114;9111
+1322;1759;22529;49;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;114;9111
+1323;1760;22529;69;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2300;1992;268;9111
+1324;1760;22529;69;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1988;268;9111
+1325;1760;22529;69;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;268;9111
+1326;1762;22529;74;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;1998;266;9111
+1327;1763;22558;17;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;506;9131
+1328;1763;22558;17;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;506;9131
+1329;1764;22558;51;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;556;9131
+1330;1765;22558;63;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1998;376;9131
+1331;1766;22558;63;2;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1997;376;9131
+1332;1767;22558;75;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;363;9131
+1333;1768;22578;7;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1989;149;9121
+1334;1768;22578;7;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2005;149;9121
+1335;1769;22578;19;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;2003;618;9121
+1336;1771;22578;33;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1500;1995;175;9121
+1337;1771;22578;33;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2013;175;9121
+1338;1772;22578;59;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;202;9121
+1339;1772;22578;59;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;202;9121
+1340;1773;22578;63;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1980;595;9121
+1341;1776;22631;7;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2006;362;9122
+1342;1777;22631;15;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;194;9122
+1343;1779;22631;22;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;159;9122
+1344;1779;22631;22;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;159;9122
+1345;1780;22631;40;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;615;9122
+1346;1781;22631;45;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;347;9122
+1347;1782;22644;6;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2020;338;9131
+1348;1783;22644;13;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;51;9131
+1349;1784;22644;19;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;1998;153;9131
+1350;1785;22644;21;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;129;9131
+1351;1785;22644;21;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;129;9131
+1352;1787;22644;34;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2011;226;9131
+1353;1788;22644;37;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;76;9131
+1354;1788;22644;37;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2017;76;9131
+1355;1789;22644;38;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2009;227;9131
+1356;1790;22644;39;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2200;2015;226;9131
+1357;1794;22646;41;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2400;1997;28;9231
+1358;1794;22646;41;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2004;28;9231
+1359;1795;22646;43;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;86;9231
+1360;1796;22646;44;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;47;9231
+1361;1796;22646;44;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;47;9231
+1362;1796;22646;44;1;1109;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;47;9231
+1363;1798;22646;69;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2010;47;9231
+1364;1798;22646;69;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;47;9231
+1365;1798;22646;69;1;1109;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;47;9231
+1366;1799;22647;1;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2004;41;9211
+1367;1800;22647;3;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;47;9211
+1368;1800;22647;3;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2003;47;9211
+1369;1801;22647;10;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;41;9211
+1370;1802;22647;14;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2014;41;9211
+1371;1802;22647;14;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;41;9211
+1372;1803;22647;20;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2015;48;9211
+1373;1804;22647;33;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2017;32;9211
+1374;1804;22647;33;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2008;32;9211
+1375;1805;22647;35;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;350;2015;58;9211
+1376;1806;22647;38;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1999;43;9211
+1377;1807;22647;55;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;1994;53;9211
+1378;1808;22648;1;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2003;227;9221
+1379;1808;22648;1;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2003;227;9221
+1380;1809;22648;9;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;310;9221
+1381;1809;22648;9;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2018;310;9221
+1382;1810;22648;11;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;68;9221
+1383;1810;22648;11;1;1109;2;3;Camion; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;10000;2015;68;9221
+1384;1810;22648;11;1;1109;3;3;Camion; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2700;2020;68;9221
+1385;1811;22648;13;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;300;9221
+1386;1811;22648;13;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;650;2018;300;9221
+1387;1812;22648;28;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2007;168;9221
+1388;1813;22648;30;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;295;9221
+1389;1814;22648;39;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;109;9221
+1390;1815;22648;56;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1992;158;9221
+1391;1816;22648;57;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;4;ES ALQUILADO, PERO USA PARA TRABAJO;1;Diesel; ;2600;1996;125;9221
+1392;1817;22654;1;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2018;1003;9222
+1393;1817;22654;1;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;1003;9222
+1394;1818;22654;8;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2001;193;9222
+1395;1818;22654;8;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;193;9222
+1396;1819;22654;27;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;342;9222
+1397;1824;22726;4;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;569;9131
+1398;1824;22726;4;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2014;569;9131
+1399;1827;22726;43;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;543;9131
+1400;1827;22726;43;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;543;9131
+1401;1828;22726;45;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2018;418;9131
+1402;1829;22758;3;1;1109;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;1200;2009;422;9121
+1403;1830;22758;7;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;1986;1192;9121
+1404;1831;22758;21;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;115;2014;155;9121
+1405;1833;22758;42;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;820;9121
+1406;1834;22808;13;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;643;9122
+1407;1835;22808;19;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;702;9122
+1408;1835;22808;19;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;702;9122
+1409;1836;22808;28;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;440;9122
+1410;1837;22808;35;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;281;9122
+1411;1837;22808;35;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2000;281;9122
+1412;1838;22808;41;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;388;9122
+1413;1838;22808;41;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;388;9122
+1414;1839;22808;56;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;356;9122
+1415;1840;22808;58;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;521;9122
+1416;1841;22808;69;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1996;573;9122
+1417;1842;22808;70;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2021;241;9122
+1418;1842;22808;70;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2019;241;9122
+1419;1843;22844;23;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;532;9112
+1420;1843;22844;23;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;532;9112
+1421;1845;22844;39;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;372;9112
+1422;1846;22844;59;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;1988;1464;9112
+1423;1848;22861;4;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1998;211;9121
+1424;1852;22861;54;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;157;9121
+1425;1853;22875;16;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2012;379;9111
+1426;1853;22875;16;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2016;379;9111
+1427;1853;22875;16;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;379;9111
+1428;1857;22880;6;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;2002;252;9122
+1429;1858;22880;13;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;254;9122
+1430;1860;22880;25;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;367;9122
+1431;1861;22880;33;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2014;607;9122
+1432;957;22880;35;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;390;9122
+1433;957;22880;35;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2016;390;9122
+1434;958;22880;37;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2012;255;9122
+1435;958;22880;37;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;255;9122
+1436;959;22880;43;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2017;439;9122
+1437;959;22880;43;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;439;9122
+1438;959;22880;43;1;1109;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;439;9122
+1439;962;22900;17;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;1975;217;9131
+1440;963;22900;21;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;327;9131
+1441;963;22900;21;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2020;327;9131
+1442;965;22900;29;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;116;9131
+1443;965;22900;29;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1997;116;9131
+1444;968;22900;42;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;320;9131
+1445;969;22940;6;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2700;1994;465;9132
+1446;970;22940;9;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;341;9132
+1447;970;22940;9;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;341;9132
+1448;970;22940;9;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;341;9132
+1449;972;22940;27;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;292;9132
+1450;972;22940;27;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;292;9132
+1451;973;22940;32;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;240;9132
+1452;974;22940;41;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2012;146;9132
+1453;974;22940;41;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1978;146;9132
+1454;979;22960;25;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2006;271;9131
+1455;982;22960;34;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;437;9131
+1456;983;22960;36;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2019;123;9131
+1457;984;22961;7;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;308;9121
+1458;984;22961;7;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2300;1997;308;9121
+1459;986;22961;29;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;125;9121
+1460;988;22961;46;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;2002;438;9121
+1461;989;23029;8;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2001;142;9131
+1462;989;23029;8;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;9999;142;9131
+1463;990;23029;15;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2008;64;9131
+1464;991;23029;23;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;9999;194;9131
+1465;992;23029;29;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;192;9131
+1466;992;23029;29;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;192;9131
+1467;993;23029;32;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;278;9131
+1468;995;23029;39;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;188;9131
+1469;995;23029;39;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2012;188;9131
+1470;996;23029;42;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;342;9131
+1471;996;23029;42;1;1109;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2016;342;9131
+1472;997;23074;11;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2012;689;9132
+1473;997;23074;11;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1996;689;9132
+1474;998;23074;43;1;1109;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;250;2005;325;9132
+1475;999;23074;47;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2022;365;9132
+1476;999;23074;47;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2013;365;9132
+1477;1000;23074;53;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;252;9132
+1478;1001;23074;56;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;398;9132
+1479;1001;23074;56;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2009;398;9132
+1480;1001;23074;56;1;1109;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;398;9132
+1481;1002;23074;58;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;404;9132
+1482;1003;23074;69;1;1109;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;5000;1986;206;9132
+1483;1003;23074;69;1;1109;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;5000;1980;206;9132
+1484;1004;23112;6;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;286;9122
+1485;1006;23112;26;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2005;524;9122
+1486;1009;23112;55;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;717;9122
+1487;1010;23112;56;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;211;9122
+1488;1011;23124;3;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;1997;123;9121
+1489;1011;23124;3;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;2001;123;9121
+1490;1012;23124;6;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2006;521;9121
+1491;1014;23124;58;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2003;272;9121
+1492;1014;23124;58;1;1109;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;272;9121
+1493;1016;23124;67;1;1109;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta;SUPRA 96 ADITIVADA;2000;2018;560;9121
+1494;1018;23124;94;1;1109;1;1;Auto; ;1;Auto - Camioneta - Camion;99; ;2;Nafta; ;1500;1993;194;9121
+1495;1022;23192;33;2;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1995;615;10131
+1496;1023;23192;39;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;402;10131
+1497;1023;23192;39;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;402;10131
+1498;1024;23192;63;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2010;210;10131
+1499;1026;23204;27;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2200;2005;347;10121
+1500;1027;23204;36;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2700;2019;281;10121
+1501;1027;23204;36;1;1110;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2700;2019;281;10121
+1502;1029;23204;41;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;236;10121
+1503;1029;23204;41;1;1110;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;1992;236;10121
+1504;1029;23204;41;1;1110;3;3;Camion; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;236;10121
+1505;1031;23204;58;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2021;600;10121
+1506;1031;23204;58;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;600;10121
+1507;1033;23206;7;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2005;242;10132
+1508;1034;23206;13;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2019;103;10132
+1509;1035;23206;21;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2000;214;10132
+1510;1037;23206;41;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2500;1996;230;10132
+1511;1038;23231;6;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;207;10111
+1512;1039;23231;7;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;191;10111
+1513;1040;23231;51;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2002;199;10111
+1514;1040;23231;51;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;199;10111
+1515;1041;23231;55;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;550;2016;141;10111
+1516;1043;23231;60;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;265;10111
+1517;1046;23249;5;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;541;10122
+1518;1047;23249;20;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;289;10122
+1519;1049;23249;33;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2002;359;10122
+1520;1049;23249;33;1;1110;2;3;Camion; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3600;9999;359;10122
+1521;1051;23249;68;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;203;10122
+1522;1054;23312;28;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;4000;2006;256;10121
+1523;1062;23318;56;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2022;500;10131
+1524;1064;23352;7;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;138;10122
+1525;1064;23352;7;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;138;10122
+1526;1064;23352;7;1;1110;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;138;10122
+1527;1064;23352;7;1;1110;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;138;10122
+1528;1066;23352;19;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1992;247;10122
+1529;1068;23352;25;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;199;10122
+1530;1070;23352;40;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2010;293;10122
+1531;1070;23352;40;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;293;10122
+1532;1071;23352;46;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;100;2015;242;10122
+1533;1071;23352;46;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;242;10122
+1534;1072;23356;5;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2004;164;10132
+1535;1073;23356;23;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;9999;297;10132
+1536;1074;23356;30;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;641;10132
+1537;1076;23356;40;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;301;10132
+1538;1076;23356;40;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;301;10132
+1539;1076;23356;40;1;1110;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2016;301;10132
+1540;1076;23356;40;1;1110;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;301;10132
+1541;1077;23356;59;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2004;339;10132
+1542;1079;23382;16;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2012;169;10111
+1543;1079;23382;16;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2014;169;10111
+1544;1081;23382;29;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;1995;193;10111
+1545;1081;23382;29;1;1110;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;193;10111
+1546;1082;23382;34;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;999;2017;278;10111
+1547;1084;23382;62;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;96;10111
+1548;1085;23382;64;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1999;158;10111
+1549;1086;23382;69;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2012;295;10111
+1550;1087;23397;38;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;1998;569;10131
+1551;1088;23397;39;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2007;487;10131
+1552;1088;23397;39;1;1110;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2015;487;10131
+1553;1089;23397;43;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1995;477;10131
+1554;1089;23397;43;1;1110;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2015;477;10131
+1555;1089;23397;43;1;1110;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;477;10131
+1556;1090;23397;64;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;9999;988;10131
+1557;1091;23427;7;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;297;10121
+1558;1092;23427;21;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;290;10121
+1559;1092;23427;21;1;1110;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;290;10121
+1560;1094;23427;28;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2000;9999;363;10121
+1561;1095;23427;31;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;281;10121
+1562;1097;23427;49;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;423;10121
+1563;1097;23427;49;1;1110;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2009;423;10121
+1564;1098;23427;61;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;365;10121
+1565;1098;23427;61;1;1110;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2000;365;10121
+1566;1098;23427;61;1;1110;3;3;Camion; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1999;365;10121
+1567;1099;23457;7;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1992;86;10112
+1568;1100;23457;8;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;136;10112
+1569;1100;23457;8;1;1110;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1998;1998;136;10112
+1570;1100;23457;8;1;1110;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1608;2000;136;10112
+1571;1100;23457;8;1;1110;4;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;136;10112
+1572;1101;23457;33;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;127;10112
+1573;1101;23457;33;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2001;127;10112
+1574;1104;23457;38;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;144;10112
+1575;1104;23457;38;1;1110;2;4;Moto; ;2;Moto - MotoCarro;3; ;2;Nafta; ;125;2018;144;10112
+1576;1105;23457;42;1;1110;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;243;10112
+1577;1105;23457;42;1;1110;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;243;10112
+1578;1106;23489;14;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta;92 ESPECIAL;100;2016;229;10112
+1579;1106;23489;14;1;1110;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;229;10112
+1580;1107;23489;20;1;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2000;445;10112
+1581;1107;23489;20;1;1110;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2021;445;10112
+1582;1109;23489;49;1;1110;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2015;187;10112
+1583;1111;23489;65;2;1110;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2008;266;10112
+1584;1114;23591;24;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;208;12111
+1585;1114;23591;24;1;1112;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2004;208;12111
+1586;1114;23591;24;1;1112;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2015;208;12111
+1587;1115;23591;30;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;145;12111
+1588;1116;23591;43;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2500;1995;203;12111
+1589;1119;23591;67;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;593;12111
+1590;1122;23645;20;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;665;12121
+1591;1123;23645;23;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2011;120;12121
+1592;1126;23645;48;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;361;12121
+1593;1130;23659;13;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;464;12112
+1594;1130;23659;13;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2018;464;12112
+1595;1131;23659;18;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2016;838;12112
+1596;1132;23659;20;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2014;535;12112
+1597;1133;23659;73;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1500;2001;521;12112
+1598;1134;23715;1;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;1;Diesel; ;1600;2004;482;12111
+1599;1136;23715;21;1;1112;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2015;374;12111
+1600;1137;23715;24;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2700;1993;300;12111
+1601;1138;23715;32;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;188;12111
+1602;1139;23715;68;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;3; ;2;Nafta; ;2800;2000;232;12111
+1603;1140;23715;73;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2011;443;12111
+1604;1142;23738;24;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;395;12122
+1605;1143;23738;28;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;375;12122
+1606;1144;23738;37;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;415;12122
+1607;1144;23738;37;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;415;12122
+1608;1145;23738;40;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;452;12122
+1609;1146;23738;48;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;2000;426;12122
+1610;1147;23738;59;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;609;12122
+1611;1150;23743;34;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;110;12132
+1612;1151;23743;37;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;402;12132
+1613;1153;23744;28;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;9999;334;12112
+1614;1153;23744;28;1;1112;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;9999;334;12112
+1615;1153;23744;28;1;1112;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2015;334;12112
+1616;1154;23744;30;1;1112;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2014;437;12112
+1617;1154;23744;30;1;1112;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2014;437;12112
+1618;1155;23744;38;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;238;12112
+1619;1862;23744;52;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1700;1995;698;12112
+1620;1863;23744;53;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;358;12112
+1621;1864;23786;7;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;2002;295;12121
+1622;1864;23786;7;1;1112;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;295;12121
+1623;1872;23786;68;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2008;410;12121
+1624;1873;23831;13;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;578;12131
+1625;1877;23831;35;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2000;481;12131
+1626;1878;23831;54;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2010;456;12131
+1627;1878;23831;54;1;1112;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1992;456;12131
+1628;1879;23901;18;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;519;12111
+1629;1879;23901;18;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;519;12111
+1630;1882;23901;58;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;191;12111
+1631;1885;23901;67;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;370;12111
+1632;1885;23901;67;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;370;12111
+1633;1887;23906;37;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2014;353;12112
+1634;1888;23906;45;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3200;2013;246;12112
+1635;1888;23906;45;1;1112;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1999;2017;246;12112
+1636;1889;23906;55;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;214;12112
+1637;1889;23906;55;1;1112;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1998;214;12112
+1638;1890;23906;56;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;628;12112
+1639;1891;23906;57;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;2001;811;12112
+1640;1892;23906;60;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2003;143;12112
+1641;1892;23906;60;1;1112;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;143;12112
+1642;1893;23906;61;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;581;12112
+1643;1893;23906;61;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2010;581;12112
+1644;1894;23911;15;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2003;464;12132
+1645;1895;23911;38;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;718;12132
+1646;1897;23911;60;1;1112;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;116;12132
+1647;1897;23911;60;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;100;2011;116;12132
+1648;1898;23911;66;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2006;336;12132
+1649;1899;23948;2;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;228;12122
+1650;1899;23948;2;1;1112;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;9999;228;12122
+1651;1899;23948;2;1;1112;3;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;99999;9999;228;12122
+1652;1900;23948;31;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;894;12122
+1653;1901;23948;44;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2006;524;12122
+1654;1901;23948;44;1;1112;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2006;524;12122
+1655;1902;23948;45;1;1112;1;3;Camion; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1994;264;12122
+1656;1905;23948;67;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2003;338;12122
+1657;1905;23948;67;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2016;338;12122
+1658;1906;23948;69;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;352;12122
+1659;1906;23948;69;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;352;12122
+1660;1907;23960;42;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;677;12121
+1661;1909;23960;62;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1308;1989;433;12121
+1662;1911;23960;67;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2005;653;12121
+1663;1911;23960;67;1;1112;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2005;653;12121
+1664;1912;23960;87;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;457;12121
+1665;1912;23960;87;1;1112;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2020;457;12121
+1666;1913;23966;3;1;1112;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2004;975;12131
+1667;1913;23966;3;1;1112;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2021;975;12131
+1668;1915;23966;61;1;1112;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;1996;770;12131
+1669;1922;23971;43;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2004;111;13112
+1670;1923;23971;48;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;272;13112
+1671;1924;23971;50;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;214;13112
+1672;1928;23978;31;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1999;2003;117;13122
+1673;1929;23978;33;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;113;13122
+1674;1933;23978;56;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;147;13122
+1675;1934;23978;59;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;95;13122
+1676;1937;23980;9;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2003;646;13121
+1677;1939;23980;16;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1997;297;13121
+1678;1943;23980;59;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1996;203;13121
+1679;1947;24028;30;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2000;285;13111
+1680;1948;24028;47;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;109;13111
+1681;1948;24028;47;1;1113;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;109;13111
+1682;1949;24028;48;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;363;13111
+1683;1950;24028;50;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2800;2012;265;13111
+1684;1952;24043;1;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;322;13131
+1685;1954;24043;27;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;9999;514;13131
+1686;1954;24043;27;1;1113;2;3;Camion; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;99999;9999;514;13131
+1687;1955;24043;31;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2005;166;13131
+1688;1955;24043;31;1;1113;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2007;166;13131
+1689;1956;24043;41;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;155;13131
+1690;1958;24061;3;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1997;248;13121
+1691;1958;24061;3;1;1113;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;248;13121
+1692;1959;24061;22;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2005;204;13121
+1693;1961;24061;43;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2010;137;13121
+1694;1963;24061;69;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;312;13121
+1695;1963;24061;69;1;1113;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;312;13121
+1696;1965;24061;73;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;673;13121
+1697;1966;24061;77;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2003;451;13121
+1698;1970;24082;39;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;135;13122
+1699;1971;24082;42;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;150;13122
+1700;1975;24096;35;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2003;255;13112
+1701;1975;24096;35;1;1113;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;255;13112
+1702;1976;24096;43;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;1973;98;13112
+1703;1976;24096;43;1;1113;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;98;13112
+1704;1977;24096;46;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;139;13112
+1705;1979;24096;48;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2000;176;13112
+1706;1981;24096;62;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2005;384;13112
+1707;1982;24096;67;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;295;13112
+1708;1982;24096;67;1;1113;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;295;13112
+1709;1983;24108;1;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2021;5;13132
+1710;1985;24108;5;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;5;13132
+1711;1987;24108;19;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2018;10;13132
+1712;1988;24108;23;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;7;13132
+1713;1988;24108;23;1;1113;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;7;13132
+1714;1988;24108;23;1;1113;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;1999;7;13132
+1715;1988;24108;23;1;1113;4;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2013;7;13132
+1716;1989;24108;31;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1992;3;13132
+1717;1991;24108;35;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;4;13132
+1718;1991;24108;35;1;1113;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2018;4;13132
+1719;1992;24108;40;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2010;16;13132
+1720;1994;24108;57;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1997;4;13132
+1721;1995;24108;63;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1300;2002;3;13132
+1722;1999;24108;81;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;9999;3;13132
+1723;2000;24135;2;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;325;13131
+1724;2002;24135;13;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;228;13131
+1725;2004;24135;42;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;2011;487;13131
+1726;2004;24135;42;1;1113;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2010;487;13131
+1727;2005;24145;6;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2018;121;13111
+1728;2006;24145;8;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2003;146;13111
+1729;2006;24145;8;1;1113;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2003;146;13111
+1730;2006;24145;8;1;1113;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2008;146;13111
+1731;2007;24145;12;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;174;13111
+1732;2008;24145;17;1;1113;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;212;13111
+1733;2008;24145;17;1;1113;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;212;13111
+1734;2008;24145;17;1;1113;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;212;13111
+1735;2009;24145;26;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;205;13111
+1736;2011;24145;30;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;288;13111
+1737;2012;24145;33;1;1113;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2019;158;13111
+1738;2013;24145;41;1;1113;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1999;201;13111
+1739;2015;24209;86;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2014;3229;14131
+1740;2016;24209;91;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2020;1286;14131
+1741;2016;24209;91;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2016;1286;14131
+1742;2016;24209;91;1;1114;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2015;1286;14131
+1743;2018;24291;5;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;194;14122
+1744;2018;24291;5;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2006;194;14122
+1745;2020;24291;36;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;222;14122
+1746;2020;24291;36;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;222;14122
+1747;2021;24291;38;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;120;2016;849;14122
+1748;2023;24291;55;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1994;191;14122
+1749;2023;24291;55;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2016;191;14122
+1750;2023;24291;55;1;1114;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2011;191;14122
+1751;2023;24291;55;1;1114;4;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;191;14122
+1752;2024;24295;16;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;314;14131
+1753;2025;24295;22;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2016;250;14131
+1754;2026;24295;32;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2700;1997;245;14131
+1755;2026;24295;32;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2015;245;14131
+1756;2027;24295;55;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2005;2000;1469;14131
+1757;2028;24295;58;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2019;263;14131
+1758;2028;24295;58;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2020;263;14131
+1759;2034;24345;35;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;313;14121
+1760;2036;24345;45;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1997;193;14121
+1761;2036;24345;45;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;193;14121
+1762;2037;24345;47;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;201;14121
+1763;2037;24345;47;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2008;201;14121
+1764;2039;24350;10;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2015;60;14112
+1765;2040;24350;18;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;170;14112
+1766;2043;24350;46;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2002;201;14112
+1767;2044;24350;74;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;1997;155;14112
+1768;2046;24444;3;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;237;14131
+1769;2047;24444;4;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2012;242;14131
+1770;2047;24444;4;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2018;242;14131
+1771;2047;24444;4;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;2014;242;14131
+1772;2050;24444;28;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2018;254;14131
+1773;2053;24444;55;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2011;601;14131
+1774;2054;24445;19;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;366;14121
+1775;2054;24445;19;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2018;366;14121
+1776;2055;24445;20;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2015;385;14121
+1777;2056;24445;33;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2015;376;14121
+1778;2057;24445;48;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;317;14121
+1779;2058;24445;53;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2007;230;14121
+1780;2059;24445;56;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2004;784;14121
+1781;2061;24455;8;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;344;14122
+1782;706;24455;9;1;1114;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;110;2017;347;14122
+1783;707;24455;10;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2012;725;14122
+1784;707;24455;10;1;1114;2;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;125;2018;725;14122
+1785;708;24455;28;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;346;14122
+1786;708;24455;28;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;346;14122
+1787;708;24455;28;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;125;2021;346;14122
+1788;709;24455;33;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;209;14122
+1789;709;24455;33;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;209;14122
+1790;710;24455;38;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2006;239;14122
+1791;711;24455;52;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;207;14122
+1792;711;24455;52;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2016;207;14122
+1793;712;24455;55;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2006;150;14122
+1794;712;24455;55;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2010;150;14122
+1795;713;24520;6;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;107;14111
+1796;714;24520;6;2;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2017;107;14111
+1797;715;24520;6;3;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;3000;1997;107;14111
+1798;716;24520;8;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1208;1998;222;14111
+1799;717;24520;9;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;20000;1998;141;14111
+1800;718;24520;14;1;1114;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;110;2000;126;14111
+1801;719;24520;18;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;233;14111
+1802;720;24520;21;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2700;1997;244;14111
+1803;720;24520;21;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2014;244;14111
+1804;721;24520;22;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2011;258;14111
+1805;722;24520;27;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2020;84;14111
+1806;723;24520;40;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2019;289;14111
+1807;723;24520;40;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2007;289;14111
+1808;724;24544;7;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2008;406;14131
+1809;725;24544;17;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;360;14131
+1810;726;24544;20;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;155;14131
+1811;727;24544;33;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4200;1989;221;14131
+1812;727;24544;33;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;221;14131
+1813;728;24544;36;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;2019;395;14131
+1814;730;24544;55;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2011;357;14131
+1815;730;24544;55;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2019;357;14131
+1816;731;24583;3;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;1972;14131
+1817;732;24624;14;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2015;285;14131
+1818;732;24624;14;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2013;285;14131
+1819;735;24624;33;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2007;138;14131
+1820;737;24624;43;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2020;357;14131
+1821;737;24624;43;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2018;357;14131
+1822;738;24624;45;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;194;14131
+1823;739;24624;46;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2009;224;14131
+1824;739;24624;46;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1993;224;14131
+1825;742;24654;12;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;439;14121
+1826;743;24654;17;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;278;14121
+1827;744;24654;23;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2000;176;14121
+1828;745;24654;27;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;138;14121
+1829;746;24654;34;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;4000;2010;215;14121
+1830;746;24654;34;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;215;14121
+1831;746;24654;34;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2009;215;14121
+1832;750;24678;6;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2018;171;14132
+1833;750;24678;6;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;171;14132
+1834;750;24678;6;1;1114;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2008;171;14132
+1835;751;24678;7;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;212;14132
+1836;752;24678;21;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2005;278;14132
+1837;753;24678;32;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;705;14132
+1838;754;24678;35;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2011;325;14132
+1839;755;24678;40;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1900;2018;236;14132
+1840;755;24678;40;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;236;14132
+1841;756;24678;47;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2021;560;14132
+1842;757;24678;53;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1500;1996;164;14132
+1843;758;24689;3;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;268;14131
+1844;762;24689;18;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2000;180;14131
+1845;766;24689;54;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2009;225;14131
+1846;766;24689;54;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2017;225;14131
+1847;766;24689;54;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;225;14131
+1848;767;24745;20;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1998;308;14121
+1849;768;24745;23;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;1162;14121
+1850;769;24745;45;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;883;14121
+1851;770;24745;56;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2004;131;14121
+1852;771;24745;71;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;235;14121
+1853;772;24745;88;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2005;355;14121
+1854;773;24745;102;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2000;475;14121
+1855;773;24745;102;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2014;475;14121
+1856;774;24763;3;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2009;460;14131
+1857;777;24763;21;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2019;490;14131
+1858;778;24763;48;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;301;14131
+1859;779;24763;54;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;287;14131
+1860;780;24763;70;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;5;Alcohol;ALCOHOL;1000;2019;684;14131
+1861;781;24763;71;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2012;158;14131
+1862;782;24779;1;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1700;1992;143;14122
+1863;783;24779;8;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2008;345;14122
+1864;784;24779;21;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2020;239;14122
+1865;784;24779;21;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;1998;239;14122
+1866;784;24779;21;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1998;239;14122
+1867;785;24779;22;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1996;127;14122
+1868;785;24779;22;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;127;14122
+1869;786;24779;35;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2007;371;14122
+1870;786;24779;35;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2012;371;14122
+1871;787;24779;54;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;59;14122
+1872;788;24779;61;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2008;212;14122
+1873;789;24779;70;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;527;14122
+1874;789;24779;70;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;527;14122
+1875;792;24805;39;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;1067;14121
+1876;793;24805;49;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2002;611;14121
+1877;794;24805;59;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;465;14121
+1878;795;24805;72;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;100;2010;973;14121
+1879;797;24850;4;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;335;14111
+1880;798;24850;7;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2001;405;14111
+1881;798;24850;7;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2010;405;14111
+1882;799;24850;13;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;9999;124;14111
+1883;802;24850;37;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2600;2000;114;14111
+1884;802;24850;37;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1600;2002;114;14111
+1885;803;24850;46;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1996;258;14111
+1886;804;24850;60;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;263;14111
+1887;804;24850;60;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2020;263;14111
+1888;804;24850;60;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;263;14111
+1889;805;24850;71;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2800;1996;324;14111
+1890;805;24850;71;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;2700;2002;324;14111
+1891;805;24850;71;1;1114;3;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;125;1997;324;14111
+1892;805;24850;71;1;1114;4;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2017;324;14111
+1893;807;24868;9;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;310;14112
+1894;807;24868;9;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;310;14112
+1895;807;24868;9;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2012;310;14112
+1896;808;24868;10;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1800;1992;343;14112
+1897;809;24868;26;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;204;14112
+1898;809;24868;26;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;204;14112
+1899;810;24868;31;1;1114;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;125;2015;363;14112
+1900;811;24868;59;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2003;261;14112
+1901;811;24868;59;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1500;2010;261;14112
+1902;812;24868;66;1;1114;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2012;462;14112
+1903;813;24868;74;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1200;2008;364;14112
+1904;814;24878;6;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2018;755;14121
+1905;815;24878;20;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2010;290;14121
+1906;815;24878;20;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2500;2014;290;14121
+1907;816;24878;51;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;893;14121
+1908;817;24878;65;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;99999;9999;276;14121
+1909;818;24878;93;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;429;14121
+1910;820;24916;30;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2012;132;14131
+1911;820;24916;30;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;200;2002;132;14131
+1912;821;24916;32;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;377;14131
+1913;821;24916;32;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;377;14131
+1914;822;24916;33;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;283;14131
+1915;822;24916;33;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;283;14131
+1916;823;24916;38;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2004;332;14131
+1917;823;24916;38;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;1998;332;14131
+1918;824;24916;40;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2012;407;14131
+1919;828;24963;1;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2017;349;14121
+1920;828;24963;1;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;349;14121
+1921;830;24963;39;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;717;14121
+1922;831;25017;15;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2012;247;14122
+1923;832;25017;16;1;1114;1;4;Moto; ;2;Moto - MotoCarro;2; ;2;Nafta; ;150;2015;394;14122
+1924;833;25017;34;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1900;2016;216;14122
+1925;834;25017;54;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2017;284;14122
+1926;835;25017;56;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1900;2015;347;14122
+1927;836;25017;61;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2016;675;14122
+1928;837;25017;63;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;258;14122
+1929;838;25017;72;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2001;496;14122
+1930;839;25051;4;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1100;2011;402;14111
+1931;841;25051;18;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1997;363;14111
+1932;841;25051;18;1;1114;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1997;363;14111
+1933;842;25051;26;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2000;214;14111
+1934;842;25051;26;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;214;14111
+1935;843;25051;27;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2017;66;14111
+1936;843;25051;27;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;650;2001;66;14111
+1937;845;25063;2;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2019;238;14131
+1938;847;25063;20;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1998;112;14131
+1939;849;25063;44;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2014;202;14131
+1940;849;25063;44;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2013;202;14131
+1941;850;25063;66;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2004;142;14131
+1942;851;25063;67;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2016;157;14131
+1943;853;25079;10;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2008;567;14121
+1944;854;25079;25;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2004;477;14121
+1945;854;25079;25;1;1114;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2005;477;14121
+1946;854;25079;25;1;1114;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;9999;477;14121
+1947;856;25079;45;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;569;14121
+1948;857;25079;54;1;1114;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2010;350;14121
+1949;857;25079;54;1;1114;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2010;350;14121
+1950;858;25079;69;1;1114;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2009;698;14121
+1951;859;25079;73;1;1114;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;243;14121
+1952;862;25128;7;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2005;86;15111
+1953;862;25128;7;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2001;86;15111
+1954;863;25128;15;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;2500;1992;114;15111
+1955;867;25128;45;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;142;15111
+1956;868;25128;52;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;1990;145;15111
+1957;869;25154;4;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2000;127;15132
+1958;869;25154;4;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;1100;2004;127;15132
+1959;870;25154;9;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2005;41;15132
+1960;871;25154;11;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1986;26;15132
+1961;872;25154;17;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1500;2003;48;15132
+1962;873;25154;37;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;3; ;1;Diesel; ;99999;9999;63;15132
+1963;875;25154;40;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;2016;40;15132
+1964;876;25154;51;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2800;2016;84;15132
+1965;877;25154;54;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;57;15132
+1966;877;25154;54;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;5;Alcohol;ALCOHOL;1200;2016;57;15132
+1967;878;25156;18;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2019;647;15131
+1968;879;25156;22;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;579;15131
+1969;880;25156;33;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1200;1994;672;15131
+1970;880;25156;33;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;672;15131
+1971;881;25156;41;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2500;2004;248;15131
+1972;881;25156;41;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1000;2005;248;15131
+1973;882;25156;66;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;326;15131
+1974;882;25156;66;1;1115;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2009;326;15131
+1975;883;25156;69;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;218;15131
+1976;884;25186;10;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;10;15112
+1977;885;25186;15;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;36;15112
+1978;886;25186;18;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;99999;9999;13;15112
+1979;887;25186;25;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;9999;14;15112
+1980;888;25186;31;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1990;28;15112
+1981;888;25186;31;1;1115;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1997;28;15112
+1982;888;25186;31;1;1115;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;9999;28;15112
+1983;890;25186;42;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1300;1993;24;15112
+1984;891;25186;49;1;1115;1;3;Camion; ;1;Auto - Camioneta - Camion;3; ;1;Diesel; ;4000;2000;39;15112
+1985;892;25186;53;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2015;81;15112
+1986;893;25189;11;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2001;671;15122
+1987;894;25189;40;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2013;425;15122
+1988;895;25189;41;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;420;15122
+1989;897;25196;4;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2006;212;15121
+1990;897;25196;4;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2021;212;15121
+1991;897;25196;4;1;1115;3;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;212;15121
+1992;898;25196;12;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2002;192;15121
+1993;899;25196;16;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;125;15121
+1994;900;25196;25;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;347;15121
+1995;904;25196;50;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;99999;9999;246;15121
+1996;905;25196;79;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2000;250;15121
+1997;905;25196;79;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2015;250;15121
+1998;905;25196;79;1;1115;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2016;250;15121
+1999;906;25245;1;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;3000;1998;117;15131
+2000;909;25245;21;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;2; ;1;Diesel; ;1800;2015;302;15131
+2001;910;25245;60;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1800;2002;220;15131
+2002;911;25245;62;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;1990;335;15131
+2003;912;25262;16;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1800;2002;285;15132
+2004;913;25262;22;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;1989;50;15132
+2005;914;25262;26;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;250;2009;200;15132
+2006;914;25262;26;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;200;15132
+2007;915;25262;35;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;1999;72;15132
+2008;916;25262;49;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;234;15132
+2009;919;25265;3;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1300;9999;67;15111
+2010;919;25265;3;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;9999;67;15111
+2011;921;25265;9;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2016;32;15111
+2012;922;25265;10;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2001;150;15111
+2013;923;25265;17;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;72;15111
+2014;923;25265;17;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;110;2018;72;15111
+2015;925;25265;43;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2005;42;15111
+2016;925;25265;43;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;1999;42;15111
+2017;926;25265;51;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;64;15111
+2018;927;25301;1;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;2015;23;15112
+2019;928;25301;14;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2001;15;15112
+2020;928;25301;14;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2004;15;15112
+2021;928;25301;14;1;1115;3;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;160;2018;15;15112
+2022;929;25301;22;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2006;50;15112
+2023;930;25301;23;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;10;15112
+2024;930;25301;23;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2021;10;15112
+2025;932;25301;53;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;40;15112
+2026;932;25301;53;1;1115;2;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1700;1999;40;15112
+2027;933;25301;57;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;2; ;2;Nafta; ;1300;9999;30;15112
+2028;934;25301;67;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2200;2000;36;15112
+2029;935;25301;81;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;3000;2001;64;15112
+2030;936;25313;16;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;125;9999;135;15122
+2031;937;25313;26;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;1600;2000;124;15122
+2032;938;25313;27;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2008;250;15122
+2033;939;25313;54;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;5700;2015;250;15122
+2034;943;25313;79;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2017;259;15122
+2035;943;25313;79;1;1115;2;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2020;259;15122
+2036;944;25313;83;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1100;1998;125;15122
+2037;946;25336;21;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;2006;347;15121
+2038;947;25336;55;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2003;2770;15121
+2039;948;25343;6;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1500;2006;538;15131
+2040;949;25343;23;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2300;2013;265;15131
+2041;949;25343;23;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2021;265;15131
+2042;950;25343;29;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2010;522;15131
+2043;951;25343;37;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2002;228;15131
+2044;951;25343;37;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1400;2006;228;15131
+2045;951;25343;37;1;1115;3;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2020;228;15131
+2046;952;25343;38;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1600;2019;184;15131
+2047;952;25343;38;1;1115;2;1;Auto; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;1300;2003;184;15131
+2048;953;25343;42;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2011;190;15131
+2049;954;25343;48;1;1115;1;2;Camioneta; ;1;Auto - Camioneta - Camion;1; ;2;Nafta; ;2000;2007;180;15131
+2050;955;25343;49;1;1115;1;1;Auto; ;1;Auto - Camioneta - Camion;1; ;1;Diesel; ;2000;1982;254;15131
+2051;956;25343;56;1;1115;1;4;Moto; ;2;Moto - MotoCarro;1; ;2;Nafta; ;150;2018;164;15131
